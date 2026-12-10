@@ -3,15 +3,15 @@
 <div align="center">
   <img
     src="assets/profile-photo.jpeg"
-    width="180"
-    height="180"
+    width="302.4"
+    height="403.2"
     style="border-radius: 50%; object-fit: cover;"
     alt="Roy Lorenz Cardenas"
   />
 </div>
 
-Computer Engineering student at the University of San Carlos focused on hardware prototyping, embedded systems, electronics, software, firmware.
-Currently seeking internship opportunities for January - June 2027.
+- Computer Engineering student at the University of San Carlos focused on hardware prototyping, embedded systems, electronics, software, firmware.
+- Currently seeking internship opportunities for January - June 2027.
 
 ## About Me
 - 🎓 BS Computer Engineering, University of San Carlos  (2023 - 2027)
@@ -89,6 +89,6 @@ Currently seeking internship opportunities for January - June 2027.
 - 🤖 Robotics and Automation
 
 ## Currently
-· Working on a 3kg sumobot competion robot and exploring mechanical designs that can be utilized in 3D printing.
-· Looking for Internship opportunities
-· Interested in designing a FOV drone using low-cost components. 
+- Working on a 3kg sumobot competion robot and exploring mechanical designs that can be utilized in 3D printing.
+- Looking for Internship opportunities
+- Interested in designing a FOV drone using low-cost components. 
