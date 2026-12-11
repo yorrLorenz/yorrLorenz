@@ -55,8 +55,10 @@
 | Project | What it does | Tech |
 |---|---|---|
 | [Thesis Control Panel](https://github.com/yorrLorenz/ThesisControlPanel) | Python Script that utilizes the serial connection between the Arduino and host device to send and receive controls and data | Python, Arduino |
+| [PIC-based Line Follower Robot](https://github.com/yorrLorenz/PIC-Line-Follower) | Utilized PIC16F877A microcontroller as the control unit sending out PD response to motor drivers based on the input of the 5-IR sensor array.  | C, 3D printing |
+| [FPGA - Digital Lock Controller](https://github.com/yorrLorenz/CPE-3101L-Digital-Lock-Controller) | Implementation of a DLC logic on a Intel MAX 10 FPGA board using Quartus| Verilog, Quartus |
+| [Kali based Client-Server-Atk-sniffer](https://github.com/yorrLorenz/InfoEng2) | A Kali based Client-Server-Atk-sniffer setup that showcases the vulnerabilities of unencrypted traffic | Python, Kali |
 | [8-bit ALU](https://github.com/yorrLorenz/CPE-3202-8-bit-ALU) | C program that simulates an 8-bit ALU with necessary flags. It accepts .asm inputs and provides output with flags  | C, Assembly |
-| [Warehouse Inventory Management System (WIMS)](https://github.com/yorrLorenz/WIMs-Final) | Centralized warehouse inventory manganment system that works across branches | JavaScript, React , Vite |
 | [WOW-TITO](https://github.com/yorrLorenz/WOW-TimeInOut) | Camera based Time In - Time Out system for a company | JavaScript, Facial Recognition, React , Vite |
 
 
