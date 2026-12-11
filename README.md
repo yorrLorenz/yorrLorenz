@@ -55,9 +55,10 @@
 | Project | What it does | Tech |
 |---|---|---|
 | [Thesis Control Panel](https://github.com/yorrLorenz/ThesisControlPanel) | Python Script that utilizes the serial connection between the Arduino and host device to send and receive controls and data | Python, Arduino |
+| [8-bit ALU](https://github.com/yorrLorenz/CPE-3202-8-bit-ALU) | C program that simulates an 8-bit ALU with necessary flags. It accepts .asm inputs and provides output with flags  | C, Assembly |
 | [Warehouse Inventory Management System (WIMS)](https://github.com/yorrLorenz/WIMs-Final) | Centralized warehouse inventory manganment system that works across branches | JavaScript, React , Vite |
 | [WOW-TITO](https://github.com/yorrLorenz/WOW-TimeInOut) | Camera based Time In - Time Out system for a company | JavaScript, Facial Recognition, React , Vite |
-| [WOW-Payroll](https://github.com/yorrLorenz/WT-Payroll-App) | Centralized Payroll-App for a company the links with the TITO system | JavaScript, MySQL, React , Vite |
+
 
 ## 🏆 Awards and Achievements
 
